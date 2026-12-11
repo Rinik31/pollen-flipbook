@@ -1,5 +1,7 @@
 # pollen-flipbook
 
+[![Made with pollinations.ai](https://raw.githubusercontent.com/pollinations/pollinations/main/packages/ui/src/brand/badge-made-with.svg)](https://pollinations.ai/?ref=badge)
+
 **Motion for the price of a thumbnail.** One image call, one sprite sheet, a
 looping animation with sound — no video model, no GPU, no card.
 
